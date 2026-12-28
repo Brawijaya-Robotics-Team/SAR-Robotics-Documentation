@@ -1,6 +1,6 @@
 # Roadmap: robodog
 
-A robodog here means a quadruped with dog-like legs, built for dynamic movement. No such research was found. **Everything on this page is a [Proposal].** Read the [quadruped roadmap](quadruped.md) first.
+A robodog here means a quadruped with dog-like legs, built for dynamic movement. No such research was found; the 2017–2018 quadrupeds used hobby servos. **Everything on this page is a [Proposal].** Read the [quadruped roadmap](quadruped.md) first.
 
 ## Differences from a servo quadruped
 

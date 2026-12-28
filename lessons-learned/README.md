@@ -8,6 +8,9 @@
 |---|---|---|---|---|
 | Jetson Nano supply unstable, sometimes switched off | Fed straight from an XL step-down module without extra capacitor | 2025: capacitors and four regulators planned; 2026: L7805 | Not confirmed solved, see [power history](../knowledge/electronics.md#jetson-nano-supply-history) | Team member |
 | Walks somewhat tilted with fuzzy or fuzzy-PID control | Unknown | – | Open, see [fuzzy code notes](../knowledge/navigation.md#fuzzy-wall-following) | Team member |
+| Faulty Sharp infrared readings made the robot hit obstacles | Unknown | – | Repeated in the trial log | 2018 trial log |
+| Robot drifts sideways without position feedback | Servo accuracy, mechanics, open-loop gait | Servos with feedback recommended | Old, still seen | Thesis in the archive |
+| Loose servo screws and sensor cables stopped runs | Vibration (likely) | Checklist before each trial | Repeated in the trial log | 2016 trial log |
 | Feet catch on the bump obstacle | Foot shape | 3D-printed shoes with rubber pads | Not solved | 2024 mechanical notes |
 | Gripper failed during competition | Damaged rubber part in the gripper gear | Replacement needed | Affected the result | 2024 mechanical notes |
 | Slipping when going down stairs | Unknown | – | 2 of 5 runs slipped | 2023 README |
@@ -28,9 +31,15 @@
 | Versions kept as copied folders | Dated folder names | Use commits, tags and branches |
 | Work only on one computer | 2026 firmware, boards, CAD, datasets | Push early and often |
 
+## Good practice from 2016–2018
+
+- **Trial log.** Every run was written down with start, target, time, result and cause of failure. This makes progress measurable and shows what to fix first. No similar log was found for later years. Examples: `archive:2017 - PROJECT BHATARA WIJAYA & TIRTAYASA/PROJECT BHATARA WIJAYA/PERHITUNGAN SKOR.xlsx`, `archive:2018 - PROJECT_/PERHITUNGAN SKOR TRIAL 2018.xlsx`.
+- **Checklist before a trial.** Power, servos, each sensor and the program mode were checked in order.
+- **Electrical notes** (`archive:2018 - PROJECT_/ELEKTRIK/catatan si Bhatara Wijaya.docx`) **[Reported]**: swapping the extinguisher data and 5 V pins shorts the STM32; tighten all cables before a run; agree on board position and pin layout between mechanics, electronics and software early.
+
 ## Habits for new research
 
 1. Use the [template](../templates/research-documentation-template.md).
-2. Record every competition result, including failures and their cause.
+2. Record every trial and competition result, including failures and their cause.
 3. Keep one place for dimensions (firmware, CAD and simulation must agree).
 4. Keep passwords, keys and personal data out of repositories.

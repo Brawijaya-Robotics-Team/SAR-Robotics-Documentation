@@ -1,6 +1,18 @@
 # Roadmap: quadruped
 
-No quadruped research was found in any source. Movement and kinematics of this robot type are a suggested starting point in [research ideas](research-ideas.md). **Everything on this page is a [Proposal].**
+Movement and kinematics of this robot type are a suggested starting point in [research ideas](research-ideas.md). Apart from the next section, **everything on this page is a [Proposal].**
+
+## Earlier work at BRT
+
+The team already tried quadrupeds in 2017–2018. **[Verified]** as code; how well they walked is mostly **[Unknown]**.
+
+| Experiment | Detail | Location |
+|---|---|---|
+| STM32F4 quadruped, August 2017 | Based on the YUME hexapod code with the middle legs switched off in the basic moves. Three joints per leg, inverse kinematics. The forward gait lifts diagonal leg pairs, like a trot | `archive:2018 - PROJECT_/RISET/QUADRUPED` |
+| Arduino quadruped | Two joints per leg (coxa and tibia), eight servos, four ultrasonic sensors | `archive:2018 - PROJECT_/RISET/Quadruped 2DOF Arduino` |
+| CAD | Drawings from June 2017 and 2018 | `archive:2018 - PROJECT_/MEKANIK/Quadruped2018.cdr` |
+
+A comment in the STM32F4 code says that a 20 cm command moved the robot about 18 cm. Some functions still contain middle-leg calls. Read this code before writing a new gait, and ask the 2017–2018 members why the work stopped.
 
 ## What can be reused
 

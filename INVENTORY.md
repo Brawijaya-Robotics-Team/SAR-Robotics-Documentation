@@ -71,6 +71,27 @@ Five workspace folders have the same `main.c` as a repository: `Test_CMPS12_stmK
 
 **Risk:** this work has no version control that we found. Back it up.
 
+## Team archive (2013–2018)
+
+Six year folders from the team's shared storage, written as `archive:`. They were never uploaded to `MEIRO-MAZE`. All were seen as a local download only, so agree on one permanent location.
+
+| Folder | Robots | Main content |
+|---|---|---|
+| `archive:2013 - PROJECT GALENA & GALENO` | GALENA, GALENO, RENATO; AFUZA code from April 2014 | AVR firmware snapshots, boards, 2013 rules, many datasheets |
+| `archive:2014 - PROJECT GUPITA & AFUZA` | GUPITA, AFUZA | Leg servo code, PID tests, boards, 3D renders |
+| `archive:2015 - PROJECT YUME & ALTAMIS` | YUME (legged), ALTAMIS (wheeled) | Boards, pin maps, firmware archives, rule book |
+| `archive:2016 - PROJECT YUME & ZHAFINA` | YUME (legged), ZHAFINA (wheeled) | Boards, national contest firmware, progress report, selection records |
+| `archive:2017 - PROJECT BHATARA WIJAYA & TIRTAYASA` | Bhatara Wijaya, TIRTAYASA | Boards, daily firmware backups, mechanics, trial logs |
+| `archive:2018 - PROJECT_` | Bhatara Wijaya | Regional and national firmware, trial logs, quadruped research, presentation |
+
+**Overlap with GitHub**, compared by file content without vendor libraries:
+
+- The 2016 national firmware in the archive matches all 81 team source files in `YUME-research-2016`.
+- The three 2018 snapshots compared share 67 to 82 of the 94 files in `BW-research-2018`.
+- Nothing from 2013–2014, ALTAMIS, ZHAFINA or the quadruped research has its own repository.
+
+**Before sharing the archive:** it holds names, team biodata, purchase records, a student thesis and copyrighted books and datasheets. Do not upload it as it is.
+
 ## Third-party references
 
 Not written by the team. Check each license before reusing code.

@@ -4,9 +4,9 @@ Questions for senior members and alumni. When answered, move the answer into the
 
 ## History and results
 
-1. How are YUME, Bhatara Wijaya and MEIRO related?
+1. How are YUME, Bhatara Wijaya and MEIRO related? Were the earlier names (GALENO, RENATO, AFUZA, GUPITA) robots or teams?
 2. In which year did KRPAI officially become KRSRI?
-3. What were the competition results from 2015 to 2022, and for 2025 and 2026?
+3. What were the results in 2013, 2019–2022, 2025 and 2026, and at the national contests? Is there an official record of the [2014–2018 awards](history/achievements.md)?
 4. Are the 2023 and 2024 results in the READMEs correct? In 2024, was the limit obstacle R9 or R10?
 5. Who worked on the robot each year and may be credited?
 
@@ -34,3 +34,11 @@ Questions for senior members and alumni. When answered, move the answer into the
 19. Did the Jetson stop switching off? Were capacitors added in 2025, and what output voltage were the XL4014 modules set to?
 20. Is the robot computer a Jetson Nano or a Jetson Orin Nano?
 21. Which code did the fuzzy and fuzzy-PID tests use, and what did the tilted walk look like?
+
+## The 2012–2018 archive
+
+22. What was GALENA? The name appears only in a folder title.
+23. Were GALENO, RENATO and AFUZA wheeled robots? Which robots won the 2014 to 2018 awards?
+24. Was TIRTAYASA the wheeled robot of 2017? Its folder contains ZHAFINA code from 2016.
+25. How well did the 2017–2018 quadrupeds walk, and why did that research stop?
+26. Where will the archive be kept, and may the thesis and the names in code headers be cited?

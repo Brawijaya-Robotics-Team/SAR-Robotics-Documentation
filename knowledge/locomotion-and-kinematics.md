@@ -14,11 +14,25 @@
 
 | Era | Method | Evidence |
 |---|---|---|
-| 2015–2017 | Static gait functions; in 2017 leg angles are converted to servo pulses | `BW-research-2017/BW_2.17_Main_Controller_Ver.1.0` |
+| 2014 | GUPITA: first inverse kinematics found, 18 servos | `archive:2014 - PROJECT GUPITA & AFUZA/KRPAI BERKAKI 2014/KRPAI 2014/Program 2014/Servo/April/29/inv 2.c` |
+| 2015–2017 | YUME and Bhatara Wijaya: the same `inv_kine` approach on STM32F4, angles converted to servo pulses | `YUME-research-2015/YUME_Main_Controller_Ver.2.0/YUME_Library/yume_hexapod_cmd.h`, `BW-research-2017/BW_2.17_Main_Controller_Ver.1.0` |
+| 2017 | Quadruped version of the same code | `archive:2018 - PROJECT_/RISET/QUADRUPED` |
 | 2018–2022 | Dynamixel movement functions with interpolation; fixed-distance moves (for example 4 cm forward) | `BW-research-2018/SOFTWARE uK UTAMA NASIONAL` |
 | 2020 | Stair climbing | `BW-research-2020/Main Code` |
 | 2023–2024 | Interpolated walking, turning, obstacle and climbing variants | `MEIRO-research-2024/BW_Library/bw_dynamixel_hexapod_cmd.c` |
 | 2026 | New IK and gait module | `test-new-kinematics-v1/Core/Src/meiro_kinematic.c` |
+
+## Measured results from an earlier hexapod **[Reported]**
+
+A student thesis in the archive tested inverse kinematics on an STM32F4 hexapod with hobby servos and a gait that lifts two legs at a time:
+
+| Commanded distance | Average error |
+|---|---|
+| 3 cm | 0.5 cm (16.7%) |
+| 10 cm | 0.6 cm (6%) |
+| 30 cm | 0.8 cm (2.7%) |
+
+On a 244 cm straight run it drifted by 2.5° on average, and 2 of 6 runs failed because the robot walked too far sideways. The thesis blames missing position feedback, servo accuracy and the mechanics. Compare this with the [tilted walk](navigation.md#fuzzy-wall-following) reported later: drift without feedback is an old problem.
 
 ## The 2026 module **[Verified]**
 

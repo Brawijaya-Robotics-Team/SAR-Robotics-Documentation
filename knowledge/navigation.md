@@ -6,7 +6,9 @@ The robot follows a **scripted mission**: a fixed sequence of actions for a know
 
 | Technique | Meaning | Since | Evidence |
 |---|---|---|---|
-| Wall following with PID | Keep a set distance to a wall | 2015 | `YUME-research-2015` |
+| Fuzzy wall following | Steering from fuzzy rules on wall distance | 2012 | `archive:2013 - PROJECT GALENA & GALENO/KRPAI 2013/Program/MK Utama/04 Desember 2012/fuzzy.c` |
+| Topological map | Move between named points with `node2node` | 2012 | `archive:2013 - PROJECT GALENA & GALENO/KRPAI 2013/Program/MK Utama/04 Desember 2012` |
+| Wall following with PID | Keep a set distance to a wall | 2014 | `archive:2014 - PROJECT GUPITA & AFUZA/KRPAI BERKAKI 2014/Robot/Software/pid.txt` |
 | Room-to-room functions | One function per route | 2016 | `YUME-research-2016` |
 | Line and carpet following | Use floor colour | 2015 | `BW-research-2017` |
 | Step counting | Move until a counter is reached | 2017 | `MEIRO-research-2024/BW_Library` |
@@ -18,9 +20,11 @@ Strength: predictable and runs on a microcontroller. Weakness: tied to one arena
 
 ## Fuzzy wall following
 
-The team has tried fuzzy and fuzzy-PID control. The robot still walked somewhat tilted at times **[Reported]** by a team member. Which code version was tested is **[Unknown]**.
+Fuzzy control is not new here: the 2012–2014 AVR robots GALENO, RENATO and AFUZA already had it, with their own membership functions. See the [early robots](../research/00-early-robots-2012-2014.md).
 
-In the stored code **[Verified]**:
+The team later tried fuzzy and fuzzy-PID control on the hexapod. The robot still walked somewhat tilted at times **[Reported]** by a team member. Which code version was tested is **[Unknown]**.
+
+In the stored hexapod code **[Verified]**:
 
 | Snapshot | Functions | Called? |
 |---|---|---|
